@@ -1,0 +1,27 @@
+h1{
+    color: red;
+}
+p{
+    color: green;
+}
+button {
+    color: brown;
+}
+p{
+    color: aqua;
+} 
+.box-open {
+    height: 100px;
+    width: 100px ;
+    background-color: green;
+    border: 1px solid #000
+    transform ;scale(1.5);
+    transform: scale()
+
+
+}
+
+
+
+
+
